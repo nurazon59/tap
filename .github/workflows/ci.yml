@@ -16,7 +16,7 @@ jobs:
       HOMEBREW_NO_AUTO_UPDATE: "1"
       HOMEBREW_NO_ANALYTICS: "1"
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - name: Tap checkout
         run: brew tap --custom-remote nurazon59/tap "$GITHUB_WORKSPACE"
       - name: Check style
